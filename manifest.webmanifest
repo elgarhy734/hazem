@@ -1,13 +1,28 @@
+
 {
-  "background_color": "#ffffff",
-  "dir": "ltr",
-  "display": "standalone",
+  "id": "./",
   "name": "DrFoods",
-  "orientation": "any",
-  "scope": "/",
   "short_name": "DrFoods",
-  "start_url": "/",
+  "description": "تطبيق دكتور فودز لطلب المنتجات وإدارة الطلبات",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
   "theme_color": "#0d5c3a",
-  "id": "DrFoods",
-  "description": "تطبيق دكتور فودز لطلب المنتحات"
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "drfoods-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "drfoods-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
