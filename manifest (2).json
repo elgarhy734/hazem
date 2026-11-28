@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "DrFoods",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "DrFoods",
+  "start_url": "/",
+  "theme_color": "#0d5c3a",
+  "id": "DrFoods",
+  "description": "تطبيق دكتور فودز لطلب المنتحات"
+}
